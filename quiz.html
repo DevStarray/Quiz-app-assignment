@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Quiz App</title>
+  </head>
+  <body>
+    <div class="container quiz-container">
+      <div class="quiz-heading">
+        <h1 class="heading">Ethicdev Quiz</h1>
+        <div class="time-box">
+          <p>Time</p>
+          <p>Left:</p>
+          <p id="timer">120</p>
+        </div>
+      </div>
+
+      <form id="quiz-form">
+        <p id="question-text">What is the full meaning of SQI</p>
+        <ul class="choice-list">
+          <li>
+            <input type="radio" name="answer" value="strong" id="strong" />
+            <label for="strong" class="choice-label"
+              >a&#41; Strong Quantitative Intelligence</label
+            >
+          </li>
+          <li>
+            <input type="radio" name="answer" value="soft" id="soft" />
+            <label for="soft" class="choice-label">
+              b&#41; Soft Quest Incoporated</label
+            >
+          </li>
+          <li>
+            <input type="radio" name="answer" value="simple" id="simple" />
+            <label for="simple" class="choice-label">
+              c&#41; Simple Query Interface</label
+            >
+          </li>
+          <li>
+            <input type="radio" name="answer" value="software" id="software" />
+            <label for="software" class="choice-label">
+              d&#41; Software Quality Institute</label
+            >
+          </li>
+        </ul>
+      </form>
+
+      <div class="quiz-button-box">
+        <button type="button" class="btn btn-previous" id="prev-btn">
+          Previous
+        </button>
+        <button type="button" class="btn btn-submit" id="submit-btn">
+          Submit
+        </button>
+        <button type="button" class="btn btn-next" id="next-btn">Next</button>
+      </div>
+
+      <div id="result-container" class="result-container" style="display: none">
+        <h2 class="result-heading">Quiz Results</h2>
+        <p class="result-text">
+          Your Score: <span id="score">0</span> /
+          <span id="total-questions">0</span>
+        </p>
+        <p class="result-percentage" id="percentage">0%</p>
+        <button type="button" class="btn start-btn" id="restart-btn">
+          Restart Quiz
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

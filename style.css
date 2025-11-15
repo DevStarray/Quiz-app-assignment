@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #221d19;
+  /* line-height: 1; */
+  color: #333;
+}
+
+.container {
+  background-color: #000;
+  border-radius: 0.4rem;
+  margin: 12rem auto;
+  max-width: 80rem;
+  height: 60rem;
+  padding: 4rem;
+}
+.quiz-container {
+  height: 50rem;
+}
+.heading {
+  color: #fff;
+  font-size: 2.4rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid #301106;
+}
+.container h3 {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #fff;
+  padding-top: 4rem;
+}
+.text-container {
+  padding-top: 4rem;
+  font-size: 1.6rem;
+  line-height: 2.5;
+  color: #fab005;
+}
+.goodluck-text {
+  padding-bottom: 2rem;
+  padding-top: 4rem;
+  color: #fff;
+}
+.container a {
+  text-decoration: none;
+}
+.start-btn {
+  background-color: #1c5f29;
+  margin: 0 auto;
+  display: block;
+  outline: none;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  border-radius: 0.4rem;
+  padding: 1.2rem 2.4rem;
+}
+
+/* quiz heading style */
+.quiz-heading {
+  border-bottom: 1px solid #301106;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.time-box {
+  font-size: 1.6rem;
+  color: #fff;
+  font-weight: 500;
+}
+/* quiz button style */
+.quiz-button-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.2rem;
+  padding-top: 4rem;
+}
+
+.btn {
+  padding: 1.2rem 3.6rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  border-radius: 0.4rem;
+}
+.btn-previous {
+  background-color: #f03e3e;
+  color: #fff;
+}
+.btn-next {
+  background-color: #1c5f29;
+  color: #fff;
+}
+.btn-submit {
+  background-color: #fff;
+  color: #000;
+}
+
+/* form style */
+#question-text {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 4rem 0 4rem 3.6rem;
+  color: #fab005;
+}
+.choice-list li {
+  list-style-type: none;
+  font-weight: 600;
+  margin: 1.8rem;
+  color: #fff;
+}
+.choice-label {
+  padding-left: 0.8rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.choice-list li input[type="radio"] {
+  cursor: pointer;
+}
+
+.btn {
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Result container styles */
+.result-container {
+  text-align: center;
+  padding: 4rem;
+  margin-top: 4rem;
+}
+
+.result-heading {
+  color: #fff;
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+}
+
+.result-text {
+  color: #fab005;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.result-percentage {
+  color: #66d9e8;
+  font-size: 2.4rem;
+  font-weight: 600;
+  margin-bottom: 3rem;
+}
